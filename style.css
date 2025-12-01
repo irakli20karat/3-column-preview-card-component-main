@@ -1,0 +1,120 @@
+:root {
+    --bright-orange: hsl(31, 77%, 52%);
+    --dark-cyan: hsl(184, 100%, 22%);
+    --very-dark-cyan: hsl(179, 100%, 13%);
+
+    --transparent-white: hsla(0, 0%, 100%, 0.75);
+    --very-light-gray: hsl(0, 0%, 95%);
+
+    --font-main: 'Lexend Deca', sans-serif;
+    --font-display: 'Big Shoulders Display';
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: 15px;
+    background-color: var(--very-light-gray);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem 1.5rem;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 920px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.card {
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card-icon {
+    margin-bottom: 2rem;
+}
+
+h2 {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    color: var(--very-light-gray);
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+}
+
+p {
+    color: var(--transparent-white);
+    line-height: 1.6;
+    margin-bottom: 5rem;
+    flex-grow: 1;
+}
+
+.col-sedan {
+    background-color: var(--bright-orange);
+}
+
+.col-suv {
+    background-color: var(--dark-cyan);
+}
+
+.col-luxury {
+    background-color: var(--very-dark-cyan);
+}
+
+button {
+    background-color: var(--very-light-gray);
+    border: 2px solid var(--very-light-gray);
+    padding: 0.8rem 2rem;
+    border-radius: 25px;
+    font-family: var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.col-sedan button {
+    color: var(--bright-orange);
+}
+
+.col-suv button {
+    color: var(--dark-cyan);
+}
+
+.col-luxury button {
+    color: var(--very-dark-cyan);
+}
+
+button:hover {
+    background-color: transparent;
+    color: var(--very-light-gray);
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.attribution a {
+    color: var(--dark-cyan);
+}
+
+@media (min-width: 800px) {
+    .container {
+        flex-direction: row;
+        border-radius: 8px;
+    }
+}
